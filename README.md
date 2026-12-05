@@ -224,7 +224,7 @@ All goals are at **0%** with no status, which matches a plan that has been set u
 
 ## Working with AI
 
-The Workflow Specialist certificate covers planning and process mapping, building and automating in Asana, AI optimization (using AI features to streamline and improve workflows), tracking and reporting, and change management and rollout. This build puts each of those into practice, and the AI piece in particular. I used AI throughout the build, both Asana's own AI and general AI assistants, and it made me more efficient. I also completed Asana's *Asana for Agentic Work Management* course.
+The Workflow Specialist certificate covers planning and process mapping, building and automating in Asana, AI optimization (using AI features to streamline and improve workflows), tracking and reporting, and change management and rollout. This build puts each of those into practice, and the AI piece in particular. I used AI throughout the build, both Asana's own AI and general AI assistants, and it made me more efficient. I also completed Asana's *Asana for Agentic Work Management* course in November 2026.
 
 Where AI came in:
 
